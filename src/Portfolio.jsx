@@ -99,8 +99,8 @@ const Portfolio = () => {
               </p>
               <div className="flex justify-center space-x-4">
                 <a 
-                  href="/resume.pdf"
-                  download="Nithya-Resume.pdf"
+                  href="/Nithya_Resume.pdf"
+                  download="Nithya_Resume.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="bg-gradient-to-r from-blue-600 to-purple-600 text-white px-8 py-3 rounded-full font-semibold hover:shadow-lg transition-all transform hover:-translate-y-1 flex items-center space-x-2"
