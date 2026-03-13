@@ -66,7 +66,7 @@ const Portfolio = () => {
       tech: ['React', 'Node.js', 'Express', 'MongoDB', 'Redux'],
       image: '/skill-share.png',
       github: 'https://github.com/nithyasundaram31/skill-share-project',
-      live: 'https://kaleidoscopic-kringle-97caed.netlify.app/',
+      live: 'https://kaleidoscopic-kringle-97caed.netlify.app',
     },
     {
       title: 'Book Library',
